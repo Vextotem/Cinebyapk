@@ -1,0 +1,52 @@
+{
+  "_help": [
+    "Edit a source's address here when it moves; no code changes needed.",
+    "servers: server/site name -> base URL. Names are the app's server names (Aura, Hermes, Apollo, Athena, Helios, Olympus, Hesperus, Tethys) plus a few helper keys.",
+    "\"Olympus\" (the Vyla API) can be added too; when it is missing the build setting (--dart-define=VYLA_API) is used.",
+    "extractors: host extractor (Hownetwork, Emturbovid, Filesim) -> extra domains it also handles, e.g. a host's new mirror.",
+    "hosts: old host -> new host, applied to every MovieBox gateway request and every video link (e.g. \"api6.aoneroom.com\": \"api7.aoneroom.com\").",
+    "bridges: hosts that only forward to the real player; they are followed automatically.",
+    "remote_url: raw URL of the online copy. It points to source_domains.json at the top of the public Vextotem/Cinebyapk repo (the app's code repo is private, and raw links to private repos don't work for installed apps). The app downloads it in the background, keeps the last good copy and applies it over this bundled file, so editing that file updates installed apps without a new APK. Empty = bundled file only.",
+    "Keys starting with _ are ignored; names are not case-sensitive."
+  ],
+  "version": 1,
+  "remote_url": "https://raw.githubusercontent.com/Vextotem/Cinebyapk/HEAD/source_domains.json",
+  "servers": {
+    "Aura": "https://vixsrc.to",
+    "Hermes": "https://api.videasy.net",
+    "Hermes player": "https://player.videasy.net",
+    "Apollo": "https://vidsrc.sh",
+    "Athena": "https://vidstuck.cc",
+    "Helios": "https://web.flix.quest",
+    "Helios playback": "https://p.flix.quest",
+    "Hesperus": "https://allmovieland.one",
+    "Hesperus player": "https://allmovieland.link",
+    "Tethys": "https://lk21.de",
+    "Tethys series": "https://tv12.lk21official.cc",
+    "Tethys search": "https://gudangvape.com",
+    "Subtitles vdrk v1": "https://sub.vdrk.site/v1",
+    "Subtitles vdrk v2": "https://sub.vdrk.site/v2",
+    "Subtitles OpenSubtitles": "https://opensubtitles-v3.strem.io",
+    "Subtitles wyzie": "https://sub.wyzie.io"
+  },
+  "extractors": {
+    "Hownetwork": [
+      "cloud.hownetwork.xyz",
+      "stream.hownetwork.xyz"
+    ],
+    "Emturbovid": [
+      "emturbovid.com"
+    ],
+    "Filesim": [
+      "co4nxtrl.com",
+      "furher.in",
+      "723qrh1p.fun",
+      "turbovidhls.com"
+    ]
+  },
+  "hosts": {},
+  "bridges": [
+    "mysync.mov",
+    "short.icu"
+  ]
+}
